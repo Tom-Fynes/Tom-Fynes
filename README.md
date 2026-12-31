@@ -55,11 +55,47 @@ More writing on the [blog](https://fynesforge.dev/blog).
 | Cloud | Azure, AWS, GCP (a bit) |
 | Tooling | Git, Docker, CI/CD, Jupyter |
 
+Explore the [interactive versions](https://fynesforge.dev/pipelines) on my site.
+
+#### [Lakehouse](https://fynesforge.dev/pipelines/lakehouse)
+
+Iceberg on S3, orchestrated by Airflow.
+
 ```mermaid
 flowchart LR
-    A[Sources] --> B[Ingestion] --> C[Transformation] --> D[Consumers]
-    O[Orchestration] -.-> B
-    O -.-> C
+    A[Sources] --> B[Debezium] --> C[(Bronze)] -->|SQLMesh| D[(Silver)] -->|SQLMesh| E[(Gold)] --> F[Trino]
+```
+
+#### [GCP Native](https://fynesforge.dev/pipelines/gcp)
+
+Modelled with dbt, orchestrated by Composer.
+
+```mermaid
+flowchart LR
+    A[Events] --> B[Pub/Sub] --> C[Dataflow] --> D[(BigQuery)] --> E[Analytics]
+```
+
+#### [Streaming](https://fynesforge.dev/pipelines/streaming)
+
+Stateful aggregations, CEP and stream-to-table writes.
+
+```mermaid
+flowchart LR
+    A[Events] --> B[Kafka] --> C[Flink]
+    C --> D[(Iceberg)]
+    C --> E[(Redis)]
+    C --> F[(Elasticsearch)]
+```
+
+#### [ELT](https://fynesforge.dev/pipelines/elt)
+
+Managed ingestion with tested, modular transformations.
+
+```mermaid
+flowchart LR
+    A[SaaS sources] --> B[Fivetran] --> C[(Snowflake)] --> D[dbt]
+    D --> E[Census]
+    D --> F[Tableau]
 ```
 
 </details>
