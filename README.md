@@ -1,100 +1,13 @@
-
-<div style="width: 100%;">
-  <a href="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/banner.svg">
-    <img src="banner.svg" style="width: 100%;" alt="Click to see the source">
-  </a>
+<div align="center">
+<a href="https://fynesforge.dev/">
+<img src="forge-banner.svg" width="100%" alt="Tom Fynes — Fynes Forge" />
+</a>
 </div>
-<h1 align="center"> 
-Hi 👋 My name is Tom 
-</h1>
-
-I'm currently working as Senior Data Engineer at EMIS Group with over 8 years experiance, skilled in Python, SQL, Airflow and more.
-
-* 🌍  I'm based in United Kingdom 
-* 🖥️  See my portfolio [here](http://Tom-fynes.GitHub.io) 
-* ✉️  You can contact me at [tf.dev@icloud.con](mailto:tf.dev@icloud.con) 
-* 🤝  I'm open to collaborating on Data related projects or any interesting Python projects
-* 🔗  Other places you can find me: &nbsp; [<img img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/soical/linkedin.svg" width="20" height="20">](https://www.linkedin.com/in/thomas-f-b00607163/)&nbsp;
- [<img img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/soical/stackoverflow.svg" width="20" height="20">](https://www.stackoverflow.com/users/7031452/tom)&nbsp;
-[<img img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="20" height="20">](https://www.twitter.com/_tom_codes)
-* 📚 Get my [Beginners data toolkit](https://tfynes.gumroad.com/l/phlyc)
-* 💻 See my free [SQL course](https://tom-fynes.github.io/) 
-
-
-<br>
-<br>
-<h2 align="center"> 
-  Skills
-</h2>
-
-<h4 align="center">
-  Programging Languages
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/programming_languages/python.svg" alt="python" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/programming_languages/c%23.svg" alt="c#" height="50" width="50" />
+​<p align="center">
+<a href="https://fynesforge.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-fynesforge.dev-1C2329?style=for-the-badge&labelColor=2A343F&color=ECDA90&logo=vercel&logoColor=ECDA90" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/thomas-f-b00607163/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1C2329?style=for-the-badge&labelColor=2A343F&color=63C5EA&logo=linkedin&logoColor=63C5EA" alt="LinkedIn" /></a>
+<a href="https://www.twitter.com/_tom_codes"><img src="https://img.shields.io/badge/X-@__tom__codes-1C2329?style=for-the-badge&labelColor=2A343F&color=DD7596&logo=x&logoColor=DD7596" alt="X" /></a>
+<a href="https://www.stackoverflow.com/users/7031452/tom"><img src="https://img.shields.io/badge/STACK_OVERFLOW-Profile-1C2329?style=for-the-badge&labelColor=2A343F&color=9F7EBE&logo=stackoverflow&logoColor=9F7EBE" alt="Stack Overflow" /></a>
+<a href="mailto:tf.dev@icloud.com"><img src="https://img.shields.io/badge/EMAIL-tf.dev%40icloud.com-1C2329?style=for-the-badge&labelColor=2A343F&color=83AFDF&logo=icloud&logoColor=83AFDF" alt="Email" /></a>
 </p>
-<h4 align="center">
-  Cloud
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/cloud/aws.svg" alt="aws" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/cloud/azure.svg" alt="azure" height="50" width="50" />
-</p>
-<h4 align="center">
-  Databases
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/databases/postgresql.svg" alt="postgres" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/databases/mysql.svg" alt="mysql" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/databases/mongodb.svg" alt="mongodb" height="50" width="50" />
-</p>
-<h4 align="center">
-  Platforms
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/platforms/docker.svg" alt="docker" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/cloud/github.svg" alt="github" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/cloud/terraform.png" alt="terrafrom" height="50" width="50" />
-</p>
-<h4 align="center">
-  Frameworks
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/frameworks/flask.svg" alt="flask" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/frameworks/django.svg" alt="django" height="50" width="50" />
-</p>
-<h4 align="center">
-  Other
-</h4>
-<p align="center"> 
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/others/git.svg" alt="git" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/others/css.svg" alt="css" height="50" width="50" />
-  <img src="https://github.com/Tom-Fynes/Tom-Fynes/blob/master/resources/others/html.svg" alt="html" height="50" width="50" />
-</p>
-
-<h2 align="center"> 
-  My Stats
-</h2>
-
-<p align="center">
-<a href="https://github.com/Tom-Fynes">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=Tom-Fynes&show_icons=true&theme=tokyonight" />
-</a>
-<a href="https://github.com/Tom-Fynes">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Tom-Fynes&layout=compact&langs_count=8&card_width=320&theme=tokyonight" />
-</a>
-</p>
-
-<p align="center">
-<a href="https://github.com/Tom-Fynes">
-  <img src="https://wakatime.com/share/@TomFynes/d7454bda-1cd5-4e0d-87fe-f26e3f4b5356.svg" width="400" height="400" />
-</a>
-<a href="https://github.com/Tom-Fynes">
-  <img src="https://wakatime.com/share/@TomFynes/e70b27e4-8109-41f0-81c8-00bb2f3b9110.svg" width="400" height="400" />
-</a>
-</p>
-
-## Support My Work
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/tomfynes)
-
+​<br />
