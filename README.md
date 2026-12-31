@@ -21,10 +21,45 @@
 - **Zero-drama ingestion:** Python, SQL, Trino/Spark-scale thinking, and Airflow/cloud orchestration that don't wake people up at 3am.
 - **Teaching the craft:** Making data engineering approachable before folks drown in buzzwords.
 
+### Fynes Forge
+
+[Fynes Forge](https://github.com/fynes-forge) is my open-source home: tools that make engineers' lives easier, plus free learning resources.
+
+| Project | What it does |
+| --- | --- |
+| [forge-mock](https://github.com/fynes-forge/forge-mock) | Python CLI that creates realistic synthetic data from SQL DDL files |
+| [ollama-usage](https://github.com/fynes-forge/ollama-usage) | Token usage logging, context warnings and a dashboard for local Ollama models |
+| [devpulse](https://github.com/fynes-forge/devpulse) | Your GitHub activity dashboard in the terminal |
+| [forge-themes](https://github.com/fynes-forge/forge-themes) | VS Code colour themes built from the Forge palette |
+| [phonics-journey](https://github.com/fynes-forge/phonics-journey) | Privacy-first, offline-only phonics app |
+
+### Free Courses
+
+| Course | Practice repo |
+| --- | --- |
+| [SQL 101](https://fynesforge.dev/docs/intro) | [sql-101](https://github.com/fynes-forge/sql-101) |
+| [Python 101](https://fynesforge.dev/python_101/intro) | [python-101](https://github.com/fynes-forge/python-101) |
+| [Git 101](https://fynesforge.dev/git_101/intro) | [git-101](https://github.com/fynes-forge/git-101) |
+| [Agents 101](https://fynesforge.dev/agents_101/intro) | — |
+
+More writing on the [blog](https://fynesforge.dev/blog).
+
 <details>
 <summary><b>Inspect the Blueprint (Stack &amp; Topology)</b></summary>
 <br />
 
-<!-- Add your stack and topology here. Keep the blank line above. -->
+| Layer | Tools |
+| --- | --- |
+| Languages | Python, SQL, JavaScript, C# |
+| Data | Trino, Starburst, Snowflake, Spark, SQLMesh, Airflow |
+| Cloud | Azure, AWS, GCP (a bit) |
+| Tooling | Git, Docker, CI/CD, Jupyter |
+
+```mermaid
+flowchart LR
+    A[Sources] --> B[Ingestion] --> C[Transformation] --> D[Consumers]
+    O[Orchestration] -.-> B
+    O -.-> C
+```
 
 </details>
