@@ -1,0 +1,134 @@
+svg width="100%" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Fynes Forge Hero Gradient -->
+    <linearGradient id="ff-hero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C2329"/>
+      <stop offset="55%" stop-color="#252E36"/>
+      <stop offset="100%" stop-color="#2A343F"/>
+    </linearGradient>
+
+    <!-- Fynes Forge Spectrum Bar -->
+    <linearGradient id="ff-spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D05786"/>
+      <stop offset="50%" stop-color="#63C5EA"/>
+      <stop offset="100%" stop-color="#9F7EBE"/>
+    </linearGradient>
+
+    <!-- Subtle Blueprint Grid -->
+    <pattern id="ff-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#4F6272" stroke-width="0.5" opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .wordmark-top {
+      font: 900 34px 'Cinzel', Georgia, 'Times New Roman', serif;
+      fill: #B7C3F3;
+      letter-spacing: 5px;
+    }
+    .wordmark-sub {
+      font: 600 12px 'Cinzel', Georgia, 'Times New Roman', serif;
+      fill: #ECDA90;
+      letter-spacing: 8px;
+    }
+    .mono {
+      font: 400 13px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+      fill: #B7C3F3;
+    }
+    .mono-muted {
+      font: 400 11px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+      fill: #83AFDF;
+    }
+    .badge-text {
+      font: 700 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+      fill: #63C5EA;
+      letter-spacing: 1.5px;
+    }
+    .node-label {
+      font: 700 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+      letter-spacing: 0.8px;
+    }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .blink { animation: blink 1.1s step-end infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="228" rx="6" fill="url(#ff-hero)" stroke="#4F6272" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="228" rx="6" fill="url(#ff-grid)"/>
+
+  <!-- Top Spectrum Accent Rule -->
+  <rect x="1" y="1" width="898" height="3" rx="1.5" fill="url(#ff-spectrum)"/>
+
+  <!-- Fynes Forge Corner Ticks (Top-Left Gold, Bottom-Right Pink) -->
+  <rect x="12" y="14" width="14" height="2" fill="#ECDA90"/>
+  <rect x="12" y="14" width="2" height="14" fill="#ECDA90"/>
+  <rect x="874" y="214" width="14" height="2" fill="#DD7596"/>
+  <rect x="886" y="202" width="2" height="14" fill="#DD7596"/>
+
+  <!-- Embedded Fynes Forge Geometric Mark -->
+  <g transform="translate(36, 44) scale(1.25)">
+    <rect x="8" y="8" width="70" height="70" rx="4" fill="#1C2329" stroke="#4F6272" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="18" y="18" width="9" height="50" fill="#B7C3F3"/>
+    <rect x="18" y="18" width="50" height="9" fill="#B7C3F3"/>
+    <rect x="18" y="38" width="37" height="7" fill="#ECDA90"/>
+    <polygon points="59,18 68,18 68,27" fill="#DD7596"/>
+    <polygon points="59,18 68,27 59,27" fill="#1C2329"/>
+    <rect x="18" y="68" width="50" height="2" fill="#63C5EA" opacity="0.65"/>
+    <rect x="66" y="29" width="2" height="39" fill="#9F7EBE" opacity="0.5"/>
+    <rect x="8" y="8" width="7" height="2" fill="#ECDA90"/>
+    <rect x="8" y="8" width="2" height="7" fill="#ECDA90"/>
+    <rect x="71" y="76" width="7" height="2" fill="#DD7596"/>
+    <rect x="75" y="72" width="2" height="6" fill="#DD7596"/>
+  </g>
+
+  <!-- Identity & Status -->
+  <g transform="translate(172, 46)">
+    <!-- Live Status Pill -->
+    <rect x="0" y="0" width="224" height="24" rx="2" fill="#1C2329" stroke="#63C5EA" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="15" cy="12" r="3.5" fill="#63C5EA" class="pulse"/>
+    <text x="27" y="16" class="badge-text">FORGE ONLINE // UK</text>
+
+    <!-- Main Wordmark -->
+    <text x="0" y="68" class="wordmark-top">TOM FYNES</text>
+    <text x="2" y="90" class="wordmark-sub">FYNES FORGE</text>
+
+    <!-- Terminal Role Line -->
+    <text x="0" y="128" class="mono">
+      <tspan fill="#DD7596">&gt;</tspan> Senior Data Engineer <tspan fill="#9F7EBE">@</tspan> <tspan fill="#AED6F1">Enlivio Health</tspan>
+    </text>
+    <text x="0" y="150" class="mono-muted">
+      Python · Trino · Airflow · Cloud · <tspan fill="#ECDA90">AI-Augmented Workflows</tspan><tspan class="blink" fill="#DD7596"> ▋</tspan>
+    </text>
+  </g>
+
+  <!-- Right-Side Pipeline Architecture Mini-Graphic -->
+  <g transform="translate(658, 42)">
+    <!-- Node 1 -->
+    <rect x="0" y="0" width="198" height="34" rx="2" fill="#1C2329" stroke="#4F6272" stroke-opacity="0.6"/>
+    <rect x="0" y="0" width="3" height="34" fill="#DD7596"/>
+    <text x="14" y="21" class="node-label" fill="#B7C3F3">01 <tspan fill="#DD7596">::</tspan> INGEST &amp; PYTHON</text>
+
+    <!-- Connector -->
+    <line x1="99" y1="34" x2="99" y2="56" stroke="#63C5EA" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <!-- Node 2 -->
+    <rect x="0" y="56" width="198" height="34" rx="2" fill="#1C2329" stroke="#4F6272" stroke-opacity="0.6"/>
+    <rect x="0" y="56" width="3" height="34" fill="#63C5EA"/>
+    <text x="14" y="77" class="node-label" fill="#B7C3F3">02 <tspan fill="#63C5EA">::</tspan> TRINO &amp; CLOUD</text>
+
+    <!-- Connector -->
+    <line x1="99" y1="90" x2="99" y2="112" stroke="#ECDA90" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <!-- Node 3 -->
+    <rect x="0" y="112" width="198" height="34" rx="2" fill="#2A343F" stroke="#ECDA90" stroke-opacity="0.65"/>
+    <rect x="0" y="112" width="3" height="34" fill="#ECDA90"/>
+    <text x="14" y="133" class="node-label" fill="#ECDA90">03 <tspan fill="#9F7EBE">::</tspan> AGENTIC AI FORGE</text>
+  </g>
+</svg>
