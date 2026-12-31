@@ -1,6 +1,7 @@
 <div align="center">
 <a href="https://fynesforge.dev/">
-<img src="forge-banner.svg" width="100%" alt="Tom Fynes — Fynes Forge" />
+https://raw.githubusercontent.com/Tom-Fynes/Tom-Fynes/master/forge-banner.svg
+
 </a>
 </div>
 ​<p align="center">
