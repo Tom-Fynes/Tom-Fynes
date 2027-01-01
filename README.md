@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/thomas-f-b00607163/"><img src="https://img.shields.io/badge/IN-Thomas_Fynes-1C2329?style=for-the-badge&labelColor=2A343F&color=63C5EA" alt="LinkedIn" /></a>
 <a href="https://x.com/_tom_codes"><img src="https://img.shields.io/badge/X-@__tom__codes-1C2329?style=for-the-badge&labelColor=2A343F&color=DD7596" alt="X" /></a>
 <a href="https://stackoverflow.com/users/7031452/tom"><img src="https://img.shields.io/badge/SO-7031452-1C2329?style=for-the-badge&labelColor=2A343F&color=9F7EBE" alt="Stack Overflow" /></a>
-<a href="mailto:tf.dev@icloud.com"><img src="https://img.shields.io/badge/MAIL-tf.dev-1C2329?style=for-the-badge&labelColor=2A343F&color=83AFDF" alt="Email" /></a>
+<a href="mailto:tom@fynesforge.dev"><img src="https://img.shields.io/badge/MAIL-tom@fynesforge.dev-1C2329?style=for-the-badge&labelColor=2A343F&color=83AFDF" alt="Email" /></a>
 </p>
 
 > [!NOTE]
